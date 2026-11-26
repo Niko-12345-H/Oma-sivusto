@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { text-align: center; font-family: Helvetica, sans-serif; background: #6b15eb; color: #ff0000; margin: 0; padding: 1rem; }
+main { max-width: 750px; margin: 2rem auto; padding: 2.5rem 1.5rem; background: pink; border-radius: 12px; font-weight: bold; }
+h1, h2, h3 { margin-top: 1.5rem; margin-bottom: 1rem; color: #6b15eb; }
+p { margin-bottom: 1.2rem; line-height: 1.4; }
+label { display: block; margin-top: 1.5rem; margin-bottom: 0.5rem; color: #6b15eb; }
+input, textarea, select { width: 90%; padding: .7rem; margin-bottom: 0.5rem; border: 2px solid #6b15eb; border-radius: 6px; }
+button, input[type="submit"] { margin-top: 1rem; padding: .7rem 1.5rem; background: #6b15eb; color: white; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; }
+a { color: #6b15eb; display: inline-block; margin: 1rem 0; }
+a:hover { background-color: yellow; font-size: 18px; }
+ul { list-style-position: inside; padding: 0; margin: 1.5rem 0; }
+li { margin-bottom: 0.5rem; }
+nav a { margin: 0 10px; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid #07ec81; }
+@media (max-width: 600px) { main { margin: .5rem auto; padding: 1.5rem 1rem; } }
+
+.kortti-rivi { display: flex; gap: 1rem; margin-top: 1.5rem; }
+.yhteystiedot-kortti { flex: 1; min-width: 0; overflow-wrap: break-word; padding: 1rem; border: 3px solid #6b15eb; border-radius: 8px; text-align: left; background: rgba(255, 255, 255, 0.3); }
+.yhteystiedot-kortti h3 { margin-top: 0; }
+.yhteystiedot-kortti p { margin-bottom: 0.5rem; }
+.yhteystiedot-kortti a { margin: 0; }

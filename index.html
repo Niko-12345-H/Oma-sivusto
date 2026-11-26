@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <title>PalauteApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Tervetuloa PalauteAppiin</h1>
+    <h2>Tietoa palvelusta</h2>
+    <p>Appi ottaa syötetyn nimen ja sähköpostin talteen. Tiedot pysyvät turvassa.</p>
+  </header>
+
+  <main>
+    <p>Sovellus on tehty siihen tarkoitukseen, että voit antaa palautetta ja että voimme lukea sekä miettiä niitä.</p>
+    
+    <div class="linkki-osio">
+      <a href="https://kpedu.fi" target="_blank">Tästä pääset eteenpäin kpedu.fi-sivustolle</a>
+    </div>
+
+    <!-- PALAUTELAATIKKO -->
+    <section class="palaute-osio">
+      <h2>Anna palautetta</h2>
+      
+      <form action="action_page.php" method="POST">
+        <div class="lomake-ryhma">
+          <label for="valinnat">Valitse aihe:</label>
+          <select name="aihe" id="valinnat">
+            <option value="kehu">Kehu</option>
+            <option value="idea">Idea</option>
+            <option value="ongelma">Ongelma</option>
+          </select>
+        </div>
+
+        <div class="lomake-ryhma">
+          <label for="nimi">Nimi:</label>
+          <input type="text" id="nimi" name="nimi" required>
+        </div>
+
+        <div class="lomake-ryhma">
+          <label for="sahkoposti">Sähköposti:</label>
+          <input type="email" id="sahkoposti" name="sahkoposti" required>
+        </div>
+
+        <div class="lomake-ryhma">
+          <label for="palaute">Palaute:</label>
+          <textarea name="palaute" id="palaute" cols="30" rows="6" required></textarea>
+        </div>
+
+        <input type="submit" value="Lähetä palaute">
+      </form>
+    </section>
+
+    <!-- SOVELLUKSEN OMINAISUUDET -->
+    <section class="ominaisuudet">
+      <ul>
+        <li>Lukittu ja turvallinen</li>
+        <li>Helppo ja nopea käyttää</li>
+      </ul>
+    </section>
+
+    <!-- UUSI YHTEYSTIEDOT-KORTTI -->
+    <section class="yhteystiedot-osio">
+      <h2>Yhteystiedot</h2>
+      
+      <div class="kortti-rivi">
+        <div class="yhteystiedot-kortti">
+          <h3>PalauteApp-tuki</h3>
+          <p class="yhteys-rivi"><strong>Oppilaitos:</strong> Keski-Pohjanmaan koulutusyhtymä (Kpedu)</p>
+          <p class="yhteys-rivi"><strong>Osoite:</strong> Närvilänkatu 8, 67100 Kokkola</p>
+          <p class="yhteys-rivi"><strong>Sähköposti:</strong> <a href="mailto:info@kpedu.fi">info@kpedu.fi</a></p>
+          <p class="yhteys-rivi"><strong>Puhelin:</strong> 040 808 5566</p>
+        </div>
+
+        <div class="yhteystiedot-kortti">
+          <h3>Hakijapalvelut</h3>
+          <p class="yhteys-rivi"><strong>Palveluaika:</strong> Ma-pe klo 9-15</p>
+          <p class="yhteys-rivi"><strong>Sähköposti:</strong> <a href="mailto:hakijapalvelut@kpedu.fi">hakijapalvelut@kpedu.fi</a></p>
+          <p class="yhteys-rivi"><strong>Puhelin:</strong> 040 808 5010</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAVIGOINTI -->
+    <nav>
+      <a href="/Etusivu/">Etusivu</a>
+      <a href="/Tietoa/">Tietoa</a>
+      <a href="/Turvallisuus/">Turvallisuus</a>
+    </nav>
+
+  </main>
+
+  <footer>
+    <h2>Tietoa sivustosta</h2>
+  </footer>
+
+  <p id="laskuri" aria-live="polite">0 merkkiä</p>
+</body>
+</html>
